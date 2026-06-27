@@ -1,0 +1,4 @@
+Nama    : Reinhart Jens Robert
+Email   : reinhartrobert23@gmail.com
+
+Deployment URL: https://friendly-daffodil-1659a9.netlify.app/
